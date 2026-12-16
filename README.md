@@ -13,5 +13,12 @@ The Etruscans created a civilization in Etruria in ancient Italy.
 
 <p> <a href="https://townames.github.io/Rasnal/Dictionary.html" target="_self">Small dictionary of Etruscan language</a>
 </p>
- 
-</p>
+<br> 
+
+<b>
+  Content licensed under
+  <a href="https://creativecommons.org/licenses/by-nc/4.0/"
+     target="_blank" rel="license noopener">
+    CC BY-NC 4.0
+  </a>
+</b>
