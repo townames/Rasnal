@@ -15,13 +15,16 @@ The Etruscans created a civilization in Etruria in ancient Italy.
 </p>
 <br> 
 
-<b>
-Contacts, email valentas7@ '' gmx.com.
-</b>
-<b>
-  Content licensed under
-  <a href="https://creativecommons.org/licenses/by-nc/4.0/"
-     target="_blank" rel="license noopener">
-    CC BY-NC 4.0
-  </a>
-</b>
+<footer>
+  <p>
+    <strong>Contact:</strong>
+    <a href="mailto:valentas7@ '' gmx.com">valentas7@ '' gmx.com</a>
+    &nbsp;|&nbsp;
+    <strong>Content licensed under:</strong>
+    <a href="https://creativecommons.org/licenses/by-nc/4.0/"
+       target="_blank"
+       rel="license noopener">
+      CC BY-NC 4.0
+    </a>
+  </p>
+</footer>
